@@ -1,0 +1,19 @@
+{
+  "candidateId": "7efb32eb-f6a5-4fb0-8318-ac680457a389",
+  "projectId": "b0ad5a5a-0fe9-4e46-8700-6a4d03b7c98e",
+  "runId": "ba15aa0c-8be6-428e-8110-cd2fc05fab65",
+  "conversationId": "7d46f4a0-d53e-4afd-bae1-1ed96004cc28",
+  "provenance": {
+    "summary": "Detected from .od-skills/simple-deck-ffcec022ba/SKILL.md after a successful run.",
+    "detectedAt": 1785801618640
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": ".od-skills/simple-deck-ffcec022ba/SKILL.md",
+      "label": ".od-skills/simple-deck-ffcec022ba/SKILL.md",
+      "size": 5684,
+      "copied": true
+    }
+  ]
+}

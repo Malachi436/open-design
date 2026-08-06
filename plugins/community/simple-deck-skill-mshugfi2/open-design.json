@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "simple-deck-skill-mshugfi2",
+  "title": "Simple Deck Skill",
+  "version": "0.1.0",
+  "description": "--- name: simple-deck en_name: \"Write an Operating Review like a Disciplined COO\" zh_name: \"像克制的 COO 一样写经营复盘\" description: | Open Design's operating review: growth, burn, and the concrete path to sustainability without l",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
